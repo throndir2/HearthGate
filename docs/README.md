@@ -1,16 +1,17 @@
 # HearthGate knowledge base
 
 **Status:** Implemented
-**Last Updated:** 2026-11-14
+**Last Updated:** 2026-12-14
 **Audience:** Contributors and agents
-**Last verified:** 2026-11-14 against f3c01d5
-**Code:** `src/HearthGate.Server/Program.cs`, `src/HearthGate.Agent/Program.cs`, `web/src/main.tsx`
+**Last verified:** 2026-12-14 against a26547f
+**Code:** `src/HearthGate.Server/Program.cs`, `src/HearthGate.Agent/Program.cs`, `web/src/main.tsx`, `scripts/check_task.py`
 
 Use this map before you read source files. The pages describe the current code, not an intended design.
 
 ## Pages
 
 - [Knowledge base contract](knowledge-base.md): How do agents search, verify, and maintain the documentation?
+- [Coding task workflow](coding-tasks.md): How do agents define checks, record evidence, stop retries, and resume work?
 - [Server and API](server.md): Where do requests, database records, and admin operations live?
 - [Accounts and security](accounts.md): How do sign-in, permissions, OIDC, and request protection work?
 - [Status and host probes](status.md): How do background checks, history, and agent caches work?

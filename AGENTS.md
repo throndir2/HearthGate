@@ -1,13 +1,15 @@
 # HearthGate agent bootstrap
 
 **Status:** Implemented
-**Last Updated:** 2026-11-14
+**Last Updated:** 2026-12-14
 **Audience:** Coding agents and contributors
-**Last verified:** 2026-11-14 against acd55ed
-**Code:** `.github/mcp.json`, `scripts/kb/`
+**Last verified:** 2026-12-14 against a26547f
+**Code:** `.github/mcp.json`, `scripts/kb/`, `scripts/check_task.py`
 
-Start with [docs/README.md](docs/README.md), the question-to-code map.
-Follow the full [repository rules](.github/copilot-instructions.md) and the [KB contract](docs/knowledge-base.md).
+1. Find the feature in the [knowledge base (KB) map](docs/README.md). Follow the [KB contract](docs/knowledge-base.md).
+2. Before edits, follow the [coding task workflow](docs/coding-tasks.md). Run `python scripts\check_task.py --plan <record>`.
+3. Use the [local checks](docs/development.md#local-build-commands-and-tools). Run `python scripts\check_task.py <record>` with all evidence before delivery.
+4. Follow the [repository rules](.github/copilot-instructions.md), including the [delivery steps](.github/copilot-instructions.md#delivery-auto-merge).
 
 ## Knowledge Base First (Required)
 

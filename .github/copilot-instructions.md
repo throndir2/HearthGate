@@ -1,10 +1,10 @@
 # HearthGate agent instructions
 
 **Status:** Implemented
-**Last Updated:** 2026-11-14
+**Last Updated:** 2026-12-14
 **Audience:** Coding agents and contributors
-**Last verified:** 2026-11-14 against acd55ed
-**Code:** `.github/mcp.json`, `scripts/kb/`
+**Last verified:** 2026-12-14 against a26547f
+**Code:** `.github/mcp.json`, `scripts/kb/`, `scripts/check_task.py`
 
 HearthGate is a self-hosted home page: a public directory, status and GitHub showcase for guests, and accounts, host health and game-server control for approved users. Work at prototype speed: smallest change that works, a quick local check, then deliver.
 
@@ -25,8 +25,9 @@ HearthGate is a self-hosted home page: a public directory, status and GitHub sho
 
 ## Autonomous loop engineering
 
-- Treat an implementation request as an outcome to deliver, not only a plan. Inspect the relevant code, implement, check locally, and fix failures.
-- Repeat until the requested behavior works and the changes reach remote `main`, or a genuine blocker remains.
+- Follow the [coding task workflow](../docs/coding-tasks.md). Before edits, run `python scripts\check_task.py --plan <record>` on the local task record.
+- Use one bounded loop. Stop at the workflow limits and report gaps. Never weaken a check to permit delivery.
+- Before delivery, inspect the evidence and run `python scripts\check_task.py <record>` without `--plan`. A plan alone is not a result.
 - Use repository patterns and available evidence to make routine decisions. Do not ask for routine confirmation or approval to continue authorized work.
 - Ask only when a necessary decision cannot be resolved from the request and available evidence, or an action needs explicit authorization.
 - Keep changes focused. Fix defects caused by the change, but do not add unrelated cleanup, features, or validation.
